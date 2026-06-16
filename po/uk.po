@@ -1,0 +1,3062 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: guitarix 0.47\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-06-16 00:00+0300\n"
+"Last-Translator: Oleksii Derhachov (uk)\n"
+"Language-Team: Ukrainian\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid ""
+"\n"
+"                            WARNING                    \n"
+"\n"
+"   The jack server is not currently running\n"
+"   You can choose to activate it or terminate gx_head   \n"
+"\n"
+"       1) activate jack   \n"
+"       2) ignore jack, start gx_head anyway   \n"
+"       3) exit gx_head   \n"
+"\n"
+"   use options menu \"jack startup control\" to\n"
+"   set a jack start program\n"
+msgstr ""
+"\n"
+"                            УВАГА                    \n"
+"\n"
+"   Сервер jack зараз не запущений\n"
+"   Ви можете активувати його або завершити gx_head   \n"
+"\n"
+"       1) запустити jack   \n"
+"       2) ігнорувати jack, запустити gx_head все одно   \n"
+"       3) вийти з gx_head   \n"
+"\n"
+"   використайте меню параметрів «jack startup control» щоб\n"
+"   задати програму запуску jack\n"
+
+msgid ""
+"\n"
+"     Guitarix:Midi learn \n"
+msgstr ""
+"\n"
+"     Guitarix:Навчання MIDI \n"
+
+msgid ""
+"\n"
+"WARNING\n"
+msgstr ""
+"\n"
+"УВАГА\n"
+
+msgid "           "
+msgstr "           "
+
+msgid "              "
+msgstr "              "
+
+msgid "                      "
+msgstr "                      "
+
+msgid "            Hz           "
+msgstr "            Гц           "
+
+msgid "            Q            "
+msgstr "            Q            "
+
+msgid ""
+"    Just move your midi controller to connect it \n"
+"    with the selected guitarix Controller. \n"
+"    As soon the Midi Controller is detected,  \n"
+"    you will see the Controller Number in the   \n"
+"    Midi Controller Number field. Press 'OK' to connect it,   \n"
+"    or move a other Midi controller.  \n"
+"    A exception is the MIDI BEAT CLOCK, \n"
+"    which isn't a Controller itself,\n"
+"    but could be used here to sync BPM controllers    \n"
+"    with external devices.  \n"
+"    To use it, you must insert '22' as Midi Controller Number   \n"
+"      \n"
+"    The same is true for the MIDI CLOCK start/stop function,    \n"
+"    which could be used to switch effects on/off.   \n"
+"    To use it, you must insert '23' as Midi Controller Number.   \n"
+"\n"
+"    Also Jack Transport is supported and can be used to control    \n"
+"    switch controllers (on/off) by connect then to    \n"
+"    Midi Controller Number '24'.    \n"
+msgstr ""
+"    Просто поворухніть MIDI-контролером, щоб підключити його \n"
+"    до обраного контролера Guitarix. \n"
+"    Щойно MIDI-контролер буде виявлено,  \n"
+"    ви побачите номер контролера у полі   \n"
+"    «Номер MIDI-контролера». Натисніть «OK», щоб підключити,   \n"
+"    або поворухніть інший MIDI-контролер.  \n"
+"    Виняток — MIDI BEAT CLOCK, \n"
+"    який сам по собі не є контролером,\n"
+"    але може використовуватись для синхронізації BPM-контролерів    \n"
+"    із зовнішніми пристроями.  \n"
+"    Для використання введіть '22' як номер MIDI-контролера   \n"
+"      \n"
+"    Те саме стосується функції MIDI CLOCK start/stop,    \n"
+"    яка може використовуватись для вмикання/вимикання ефектів.   \n"
+"    Для використання введіть '23' як номер MIDI-контролера.   \n"
+"\n"
+"    Також підтримується Jack Transport — його можна використовувати    \n"
+"    для керування перемикачами (увімк./вимк.), підключивши їх до    \n"
+"    MIDI-контролера з номером '24'.    \n"
+
+msgid "   Mix   "
+msgstr "   Мікс   "
+
+msgid "   attack s "
+msgstr "   атака с "
+
+msgid "   feedback "
+msgstr "   фідбек  "
+
+msgid "   frequency  "
+msgstr "   частота   "
+
+msgid "   time ms  "
+msgstr "   час мс   "
+
+msgid "  Drive "
+msgstr "  Драйв "
+
+msgid "  amount dB "
+msgstr "  величина дБ "
+
+msgid "  decay   "
+msgstr "  спад    "
+
+msgid "  delay  "
+msgstr "  затримка"
+
+msgid "  delay width  "
+msgstr "  ширина затр. "
+
+msgid "  depth  "
+msgstr "  глибина"
+
+msgid "  drive "
+msgstr "  драйв "
+
+msgid "  dry/wet "
+msgstr "  сух./обр."
+
+msgid "  dry/wet  "
+msgstr "  сух./обр."
+
+msgid "  freq  "
+msgstr "  частота"
+
+msgid "  freq width   "
+msgstr "  ширина час.  "
+
+msgid "  gain "
+msgstr "  підсил."
+
+msgid "  gain  "
+msgstr "  підсил. "
+
+msgid "  level "
+msgstr "  рівень "
+
+msgid "  level  "
+msgstr "  рівень  "
+
+msgid "  release s "
+msgstr "  згасання с"
+
+msgid "  time (bpm) "
+msgstr "  час (уд/хв)"
+
+msgid "  wah   "
+msgstr "  вава   "
+
+msgid "  wet/feedback"
+msgstr "  обр./фідбек"
+
+msgid " (*changed*)"
+msgstr " (*змінено*)"
+
+msgid " Bass Boost  "
+msgstr " Підсил. басів"
+
+msgid " Jack Starter "
+msgstr " Запуск Jack  "
+
+msgid " LFO freq (bpm)"
+msgstr " LFO частота (уд/хв)"
+
+msgid " Master Volume  "
+msgstr " Гучність майстра"
+
+msgid " Presence "
+msgstr " Присутність"
+
+msgid " Reverb  "
+msgstr " Реверб  "
+
+msgid " amount "
+msgstr " величина"
+
+msgid " attack "
+msgstr " атака  "
+
+msgid " bandwidth "
+msgstr " смуга пропуск."
+
+msgid " delay (bpm)"
+msgstr " затримка (уд/хв)"
+
+msgid " delay (bpm) "
+msgstr " затримка (уд/хв)"
+
+msgid " delay of at least %1% microsecs"
+msgstr " затримка не менше %1% мкс"
+
+msgid " delay offset"
+msgstr " зміщення затримки"
+
+msgid " effect "
+msgstr " ефект  "
+
+msgid " excursion "
+msgstr " відхилення"
+
+msgid " feedback "
+msgstr " фідбек  "
+
+msgid " harmonics dB "
+msgstr " гармоніки дБ "
+
+msgid " high "
+msgstr " високі"
+
+msgid " in diff 1 "
+msgstr " вх. різн. 1"
+
+msgid " in diff 2 "
+msgstr " вх. різн. 2"
+
+msgid " in preset"
+msgstr " у пресеті"
+
+msgid " in settings"
+msgstr " у налаштуваннях"
+
+msgid " low "
+msgstr " низькі"
+
+msgid " low-pass "
+msgstr " низькочастотний"
+
+msgid " middle h. "
+msgstr " серед. в. "
+
+msgid " middle l. "
+msgstr " серед. н. "
+
+msgid " not found in "
+msgstr " не знайдено у "
+
+msgid " ping-pong"
+msgstr " пінг-понг"
+
+msgid " release "
+msgstr " згасання"
+
+msgid " time ms "
+msgstr " час мс  "
+
+msgid " vibrato "
+msgstr " вібрато "
+
+msgid "%1% -> controller %2% [%3%]"
+msgstr "%1% -> контролер %2% [%3%]"
+
+msgid "%1% from file %2%"
+msgstr "%1% з файлу %2%"
+
+msgid "%1% is a state file, not a preset file"
+msgstr "%1% — файл стану, а не файл пресету"
+
+msgid ""
+")\n"
+"\n"
+"This Application is to a large extent provided\n"
+"with the marvelous faust compiler.Yann Orlary\n"
+"(http://faust.grame.fr/)\n"
+"\n"
+"A large part is based on the work of Julius Orion Smith\n"
+"(http://ccrma.stanford.edu/realsimple/faust/)\n"
+"and Albert Graef\n"
+"(http://q-lang.sourceforge.net/examples.html#Faust)\n"
+"\n"
+msgstr ""
+")\n"
+"\n"
+"Цей застосунок значною мірою створено за допомогою\n"
+"чудового компілятора faust. Yann Orlary\n"
+"(http://faust.grame.fr/)\n"
+"\n"
+"Значна частина базується на роботі Julius Orion Smith\n"
+"(http://ccrma.stanford.edu/realsimple/faust/)\n"
+"та Albert Graef\n"
+"(http://q-lang.sourceforge.net/examples.html#Faust)\n"
+"\n"
+
+msgid "--"
+msgstr "--"
+
+msgid "---"
+msgstr "---"
+
+msgid "-1 = dry, 1 = wet"
+msgstr "-1 = сухий, 1 = оброблений"
+
+msgid "-G and -b cannot be used together"
+msgstr "-G та -b не можна використовувати разом"
+
+msgid "-N and -L cannot be used together"
+msgstr "-N та -L не можна використовувати разом"
+
+msgid "-c and -r cannot be used together"
+msgstr "-c та -r не можна використовувати разом"
+
+msgid "12AT7"
+msgstr "12AT7"
+
+msgid "12AT7 feedback"
+msgstr "12AT7 фідбек"
+
+msgid "12AU7"
+msgstr "12AU7"
+
+msgid "12AU7 feedback"
+msgstr "12AU7 фідбек"
+
+msgid "12ax7"
+msgstr "12ax7"
+
+msgid "12ax7 feedback"
+msgstr "12ax7 фідбек"
+
+msgid "1x12"
+msgstr "1x12"
+
+msgid "1x15"
+msgstr "1x15"
+
+msgid "2x10"
+msgstr "2x10"
+
+msgid "2x12"
+msgstr "2x12"
+
+msgid "3 Band EQ"
+msgstr "3-смуговий EQ"
+
+msgid "4x10"
+msgstr "4x10"
+
+msgid "4x12"
+msgstr "4x12"
+
+msgid "6C16"
+msgstr "6C16"
+
+msgid "6DJ8"
+msgstr "6DJ8"
+
+msgid "6DJ8 feedback"
+msgstr "6DJ8 фідбек"
+
+msgid "6V6"
+msgstr "6V6"
+
+msgid ""
+"<b><big>Using the mouse in the graph window</big></b>\n"
+"\n"
+"<b>set delay / offset:</b> drag top scale\n"
+"<b>cut left:</b>   ctrl + left mouse button\n"
+"<b>cut right:</b> ctrl + right mouse button\n"
+"\n"
+"gain line (initially just a green line at the top + corner areas):\n"
+"<b>move point:</b> drag with mouse\n"
+"<b>add point:</b> click on green line\n"
+"<b>delete point:</b> click with right mouse button\n"
+"\n"
+"<b>zoom in / out:</b> use scroll wheel\n"
+"<b>move left / right:</b> drag graph area\n"
+"\n"
+"<b>move mark / zoom center:</b> drag triangle in the bottom area\n"
+"<b>switch between 2 predefined scales:</b> click right mouse button\n"
+"\n"
+"<big>click on the displays in the settings frame\n"
+"to change values with the keyboard</big>"
+msgstr ""
+"<b><big>Використання миші у вікні графіка</big></b>\n"
+"\n"
+"<b>встановити затримку / зміщення:</b> перетягніть верхню шкалу\n"
+"<b>обрізати ліворуч:</b>   ctrl + ліва кнопка миші\n"
+"<b>обрізати праворуч:</b> ctrl + права кнопка миші\n"
+"\n"
+"лінія підсилення (спочатку просто зелена лінія вгорі + кутові ділянки):\n"
+"<b>перемістити точку:</b> перетягнути мишею\n"
+"<b>додати точку:</b> клік на зеленій лінії\n"
+"<b>видалити точку:</b> клік правою кнопкою миші\n"
+"\n"
+"<b>збільшити / зменшити:</b> колесо прокручування\n"
+"<b>посунути ліво / право:</b> перетягнути область графіка\n"
+"\n"
+"<b>перемістити мітку / центр масштабу:</b> перетягнути трикутник знизу\n"
+"<b>перемикання між 2 попередньо заданими шкалами:</b> права кнопка миші\n"
+"\n"
+"<big>клікніть на дисплеї у блоці налаштувань\n"
+"щоб змінити значення з клавіатури</big>"
+
+msgid "<b>Chan.:</b>"
+msgstr "<b>Кан.:</b>"
+
+msgid "<b>Channel</b>"
+msgstr "<b>Канал</b>"
+
+msgid "<b>Dir:</b>"
+msgstr "<b>Тека:</b>"
+
+msgid "<b>Display</b>"
+msgstr "<b>Дисплей</b>"
+
+msgid "<b>File:</b>"
+msgstr "<b>Файл:</b>"
+
+msgid "<b>Format:</b>"
+msgstr "<b>Формат:</b>"
+
+msgid "<b>Guitarix:gx_head</b> ("
+msgstr "<b>Guitarix:gx_head</b> ("
+
+msgid "<b>IR File Details</b>"
+msgstr "<b>Деталі IR-файлу</b>"
+
+msgid "<b>Length:</b>"
+msgstr "<b>Довжина:</b>"
+
+msgid "<b>Mix</b>"
+msgstr "<b>Мікс</b>"
+
+msgid "<b>Parameter (live update)</b>"
+msgstr "<b>Параметр (оновлення в реальному часі)</b>"
+
+msgid "<b>Samplerate:</b>"
+msgstr "<b>Частота дискретизації:</b>"
+
+msgid "<b>Settings</b>"
+msgstr "<b>Налаштування</b>"
+
+msgid "<b>standard control program for jackd</b>"
+msgstr "<b>стандартна програма керування jackd</b>"
+
+msgid ""
+"<b>use jackd autostart</b>\n"
+"jackd must be configured (e.g. by running qjackctl)\n"
+"might not work if your soundcard is used by pulseaudio and your jackd version is not able to communicate over DBus"
+msgstr ""
+"<b>використовувати автозапуск jackd</b>\n"
+"jackd має бути налаштований (наприклад, за допомогою qjackctl)\n"
+"може не працювати, якщо звукова карта зайнята pulseaudio і версія jackd не підтримує зв'язок через DBus"
+
+msgid "<small><small>dry</small></small>"
+msgstr "<small><small>сухий</small></small>"
+
+msgid "<small><small>wet</small></small>"
+msgstr "<small><small>оброблений</small></small>"
+
+msgid "<small>MSec</small>"
+msgstr "<small>мс</small>"
+
+msgid "<small>Samples</small>"
+msgstr "<small>Семпли</small>"
+
+msgid "?"
+msgstr "?"
+
+msgid "A2 Style"
+msgstr "A2 Style"
+
+msgid "AC-15 Style"
+msgstr "AC-15 Style"
+
+msgid "AC-30 Style"
+msgstr "AC-30 Style"
+
+msgid "AC30 Style"
+msgstr "AC30 Style"
+
+msgid "A_ll"
+msgstr "_Всі"
+
+msgid "Alien Freq"
+msgstr "Alien Freq"
+
+msgid "Amount"
+msgstr "Величина"
+
+msgid "Amount of distortion"
+msgstr "Величина дисторшну"
+
+msgid "Amp"
+msgstr "Підсилювач"
+
+msgid "Amp Impulse"
+msgstr "Імпульс підсилювача"
+
+msgid "Ampeg Style"
+msgstr "Ampeg Style"
+
+msgid "Amplifier"
+msgstr "Підсилювач"
+
+msgid "Anticlip (db)"
+msgstr "Антикліп (дБ)"
+
+msgid "Attack"
+msgstr "Атака"
+
+msgid "Audio Engine"
+msgstr "Звуковий рушій"
+
+msgid "Auto _Gain correction"
+msgstr "Авто корекція _підсилення"
+
+msgid "BPM"
+msgstr "уд/хв"
+
+msgid "B_ypass Midi Switch"
+msgstr "Б_айпас MIDI-перемикача"
+
+msgid "Background:"
+msgstr "Фон:"
+
+msgid "Balance"
+msgstr "Баланс"
+
+msgid "Band 1"
+msgstr "Смуга 1"
+
+msgid "Band 2"
+msgstr "Смуга 2"
+
+msgid "Band 3"
+msgstr "Смуга 3"
+
+msgid "Band 4"
+msgstr "Смуга 4"
+
+msgid "Band 5"
+msgstr "Смуга 5"
+
+msgid "Bandwidth"
+msgstr "Смуга пропускання"
+
+msgid "Bank"
+msgstr "Банк"
+
+msgid "Bass"
+msgstr "Низькі"
+
+msgid "Bass Enhancer"
+msgstr "Підсилювач басів"
+
+msgid "BassEnhancer"
+msgstr "BassEnhancer"
+
+msgid "Bassbooster"
+msgstr "Bassbooster"
+
+msgid "Bassman Style"
+msgstr "Bassman Style"
+
+msgid "Baxandall"
+msgstr "Baxandall"
+
+msgid "Beats per Minute"
+msgstr "Удари за хвилину"
+
+msgid "BiQuad Filter"
+msgstr "Біквадратний фільтр"
+
+msgid "BiQuadFilter"
+msgstr "BiQuadFilter"
+
+msgid "Boutique Style"
+msgstr "Boutique Style"
+
+msgid "Brightness:"
+msgstr "Яскравість:"
+
+msgid "Briliant"
+msgstr "Блискучий"
+
+msgid "Brings in even harmonics"
+msgstr "Додає парні гармоніки"
+
+msgid "Buf state"
+msgstr "Стан буфера"
+
+msgid ""
+"CHANGING THE JACK_BUFFER_SIZE ON THE FLY \n"
+"MAY CAUSE UNPREDICTABLE EFFECTS \n"
+"TO OTHER RUNNING JACK APPLICATIONS. \n"
+"DO YOU WANT TO PROCEED ?"
+msgstr ""
+"ЗМІНА JACK_BUFFER_SIZE НА ЛЬОТУ \n"
+"МОЖЕ СПРИЧИНИТИ НЕПЕРЕДБАЧУВАНІ ЕФЕКТИ \n"
+"В ІНШИХ ЗАПУЩЕНИХ JACK-ЗАСТОСУНКАХ. \n"
+"ПРОДОВЖИТИ ?"
+
+msgid "C_ompress all"
+msgstr "С_тиснути все"
+
+msgid "Cabinet"
+msgstr "Кабінет"
+
+msgid "Can't activate JACK gx_amp client"
+msgstr "Не вдалося активувати JACK-клієнт gx_amp"
+
+msgid "Can't activate JACK gx_amp_fx client"
+msgstr "Не вдалося активувати JACK-клієнт gx_amp_fx"
+
+msgid "Cannot load symbol 'get_gx_plugin': %1%"
+msgstr "Не вдалося завантажити символ 'get_gx_plugin': %1%"
+
+msgid "Cannot open library: %1%"
+msgstr "Не вдалося відкрити бібліотеку: %1%"
+
+msgid ""
+"Center-frequency of second-order Regalia-Mitra peaking equalizer section 1"
+msgstr "Центральна частота секції 1 пікового EQ Regalia-Mitra другого порядку"
+
+msgid ""
+"Center-frequency of second-order Regalia-Mitra peaking equalizer section 2"
+msgstr "Центральна частота секції 2 пікового EQ Regalia-Mitra другого порядку"
+
+msgid "Charisma"
+msgstr "Харизма"
+
+msgid "Chorus"
+msgstr "Хорус"
+
+msgid "Chorus Mono"
+msgstr "Хорус моно"
+
+msgid "Clean/Dist"
+msgstr "Чист./Дист."
+
+msgid "Clip"
+msgstr "Кліп"
+
+msgid "Coloration"
+msgstr "Забарвлення"
+
+msgid "Compress or Mute the selected band, or Bypass The Compressor"
+msgstr "Стиснути або заглушити вибраний діапазон, або байпас компресора"
+
+msgid "Compression ratio"
+msgstr "Коефіцієнт стиснення"
+
+msgid "Compressor"
+msgstr "Компресор"
+
+msgid "Contrast convolver"
+msgstr "Контрастний згорточний фільтр"
+
+msgid "Convolver"
+msgstr "Згорточний фільтр"
+
+msgid "Could not change latency"
+msgstr "Не вдалося змінити затримку"
+
+msgid "Crossfade between delayed chunks in percents"
+msgstr "Крос-фейд між затриманими блоками у відсотках"
+
+msgid "Crossover B1-B2 (hz)"
+msgstr "Розподіл B1-B2 (Гц)"
+
+msgid "Crossover B2-B3 (hz)"
+msgstr "Розподіл B2-B3 (Гц)"
+
+msgid "Crossover B3-B4 (hz)"
+msgstr "Розподіл B3-B4 (Гц)"
+
+msgid "Crossover B4-B5 (hz)"
+msgstr "Розподіл B4-B5 (Гц)"
+
+msgid "Crossover fi.bandpass frequency"
+msgstr "Частота полосового фільтра кросовера"
+
+msgid "Crossover frequency (Hz) separating low and middle frequencies"
+msgstr "Частота кросовера (Гц) між низькими та середніми частотами"
+
+msgid "Crybaby"
+msgstr "Crybaby"
+
+msgid "DC level in LFO"
+msgstr "Рівень постійного струму в LFO"
+
+msgid "Damp"
+msgstr "Загасання"
+
+msgid "Decay"
+msgstr "Спад"
+
+msgid "Decay 1"
+msgstr "Спад 1"
+
+msgid "Decay 2"
+msgstr "Спад 2"
+
+msgid "Decay Times in Bands"
+msgstr "Час спаду по діапазонах"
+
+msgid "Default"
+msgstr "За замовчуванням"
+
+msgid "Delay"
+msgstr "Затримка"
+
+msgid "Delay L"
+msgstr "Затримка Л"
+
+msgid "Delay R"
+msgstr "Затримка П"
+
+msgid "Delay Width"
+msgstr "Ширина затримки"
+
+msgid "Delay in Beats per Minute"
+msgstr "Затримка в уд/хв"
+
+msgid "Delay in ms before reverberation begins"
+msgstr "Затримка в мс перед початком реверберації"
+
+msgid "Delay time in milliseconds"
+msgstr "Час затримки у мілісекундах"
+
+msgid "Delta Delay"
+msgstr "Дельта-затримка"
+
+msgid "Depth"
+msgstr "Глибина"
+
+msgid "Detune"
+msgstr "Детюн"
+
+msgid "Deville Style"
+msgstr "Deville Style"
+
+msgid "Digi Delay"
+msgstr "Цифрова затримка"
+
+msgid "Digi Delay S"
+msgstr "Цифрова затримка S"
+
+msgid "Digital Delay"
+msgstr "Цифрова затримка"
+
+msgid "Digital Delay Stereo Version"
+msgstr "Цифрова затримка (стерео)"
+
+msgid "Digital Record"
+msgstr "Цифровий запис"
+
+msgid "Digital Stereo Delay"
+msgstr "Цифрова стерео затримка"
+
+msgid "Directoutputr"
+msgstr "Прямий вихід"
+
+msgid "Discard changes to plugin definitions?"
+msgstr "Відкинути зміни у визначеннях плагінів?"
+
+msgid "Distortion"
+msgstr "Дисторшн"
+
+msgid "Distortion resonator"
+msgstr "Резонатор дисторшну"
+
+msgid "Don't bother me again with such a question, I know what I am doing"
+msgstr "Більше не питати мене про це, я знаю що роблю"
+
+msgid "Drag'n' Drop Handle"
+msgstr "Перетягування"
+
+msgid "Drive"
+msgstr "Драйв"
+
+msgid "Drum"
+msgstr "Барабан"
+
+msgid "DrumSequencer"
+msgstr "Барабанний секвенсор"
+
+msgid "Dry"
+msgstr "Сухий"
+
+msgid "Dry amount"
+msgstr "Рівень сухого сигналу"
+
+msgid "Dry/FB"
+msgstr "Сух./ФБ"
+
+msgid "Dry/Wet"
+msgstr "Сух./Обр."
+
+msgid "Duck Delay"
+msgstr "Затримка з даккінгом"
+
+msgid "E_xpand all"
+msgstr "Р_озгорнути все"
+
+msgid "Echo"
+msgstr "Відлуння"
+
+msgid "Echo / Delay"
+msgstr "Відлуння / Затримка"
+
+msgid "Echo in Beats per Minute"
+msgstr "Відлуння в уд/хв"
+
+msgid "Edit a MIDI name to choose your own"
+msgstr "Редагувати MIDI-назву для власного вибору"
+
+msgid "Effect"
+msgstr "Ефект"
+
+msgid "Engine _Bypass"
+msgstr "Байпас _рушія"
+
+msgid "Engine _Mute"
+msgstr "_Заглушити рушій"
+
+msgid ""
+"Engine status: click to toggle muting\n"
+"  green:   running\n"
+"  yellow:   bypassed\n"
+"  red:       muted\n"
+"click with middle mouse button to connect\n"
+"to midi controller"
+msgstr ""
+"Стан рушія: клік для перемикання заглушення\n"
+"  зелений:  працює\n"
+"  жовтий:    байпас\n"
+"  червоний:  заглушено\n"
+"клік середньою кнопкою миші для підключення\n"
+"до MIDI-контролера"
+
+msgid "Engl Style"
+msgstr "Engl Style"
+
+msgid "Error opening '%1%'"
+msgstr "Помилка відкриття '%1%'"
+
+msgid "Error reading file path %1%"
+msgstr "Помилка читання шляху файлу %1%"
+
+msgid "Excursion"
+msgstr "Екскурсія"
+
+msgid "Exit"
+msgstr "Вихід"
+
+msgid "Expander"
+msgstr "Експандер"
+
+msgid "External"
+msgstr "Зовнішній"
+
+msgid "Feedback"
+msgstr "Фідбек"
+
+msgid "F/B"
+msgstr "Ф/Б"
+
+msgid "Fender Style"
+msgstr "Fender Style"
+
+msgid "Filter 1"
+msgstr "Фільтр 1"
+
+msgid "Filter 2"
+msgstr "Фільтр 2"
+
+msgid "Flanger"
+msgstr "Фленджер"
+
+msgid "Flanger GX"
+msgstr "Фленджер GX"
+
+msgid "Flanger Mono"
+msgstr "Фленджер моно"
+
+msgid "Fold"
+msgstr "Згин"
+
+msgid "Freeverb"
+msgstr "Freeverb"
+
+msgid "Freeze"
+msgstr "Заморозка"
+
+msgid "Freeze the current delay"
+msgstr "Заморозити поточну затримку"
+
+msgid "Freq"
+msgstr "Част."
+
+msgid "Freq X"
+msgstr "Част. X"
+
+msgid "Frequency"
+msgstr "Частота"
+
+msgid ""
+"Frequency (Hz) at which the high-frequency T60 is half the middle-band's T60"
+msgstr ""
+"Частота (Гц), при якій T60 на високих = половині T60 середнього діапазону"
+
+msgid "Frequency Width"
+msgstr "Ширина частоти"
+
+msgid "Fuzz"
+msgstr "Фаз"
+
+msgid "GUITARIX ERROR"
+msgstr "ПОМИЛКА GUITARIX"
+
+msgid "Gain"
+msgstr "Підсилення"
+
+msgid "Gain (db)"
+msgstr "Підсилення (дБ)"
+
+msgid "Gain L"
+msgstr "Підсил. Л"
+
+msgid "Gain R"
+msgstr "Підсил. П"
+
+msgid "Gibsen Style"
+msgstr "Gibsen Style"
+
+msgid "Graphic EQ"
+msgstr "Графічний EQ"
+
+msgid "Guitar Effects"
+msgstr "Гітарні ефекти"
+
+msgid "Guitarix Category"
+msgstr "Категорія Guitarix"
+
+msgid "Guitarix Commandline Option Error"
+msgstr "Помилка параметрів командного рядка Guitarix"
+
+msgid "Guitarix JConvolver Parameters"
+msgstr "Параметри JConvolver Guitarix"
+
+msgid "Guitarix fatal error"
+msgstr "Критична помилка Guitarix"
+
+msgid "HF Damp"
+msgstr "Загас. ВЧ"
+
+msgid "HF damping"
+msgstr "Загасання високих частот"
+
+msgid "Harmonics"
+msgstr "Гармоніки"
+
+msgid "Hi"
+msgstr "Вис."
+
+msgid "HiMid"
+msgstr "Вис-Сер."
+
+msgid "High"
+msgstr "Високі"
+
+msgid "High (hz)"
+msgstr "Високі (Гц)"
+
+msgid "High Shelf (Hz)"
+msgstr "Полиця ВЧ (Гц)"
+
+msgid "High Shelf (hz)"
+msgstr "Полиця ВЧ (Гц)"
+
+msgid "HighGain Style"
+msgstr "HighGain Style"
+
+msgid "Highcut"
+msgstr "Зрізання ВЧ"
+
+msgid "Highpass"
+msgstr "Верхні пропускання"
+
+msgid "Highpass filter frequency in the feedback loop"
+msgstr "Частота фільтра верхніх частот у петлі зворотного зв'язку"
+
+msgid "Hipass"
+msgstr "Верх. пропуск."
+
+msgid "Hold"
+msgstr "Утримання"
+
+msgid "Hughes&Kettner Style"
+msgstr "Hughes&Kettner Style"
+
+msgid "Hz"
+msgstr "Гц"
+
+msgid "I really tried to get jack up and running, sorry ... "
+msgstr "Я дійсно намагався запустити JACK, вибач... "
+
+msgid "I_nsert"
+msgstr "В_ставити"
+
+msgid "Ibanez Style"
+msgstr "Ibanez Style"
+
+msgid "Idx"
+msgstr "Інд."
+
+msgid "Ignore Jack"
+msgstr "Ігнорувати JACK"
+
+msgid "Ignoring jackd ..."
+msgstr "Ігнорую jackd ..."
+
+msgid "ImpulseResponse"
+msgstr "Імпульсна відповідь"
+
+msgid "Include MIDI in _presets"
+msgstr "Включати MIDI у _пресети"
+
+msgid "Input"
+msgstr "Вхід"
+
+msgid "Input 1"
+msgstr "Вхід 1"
+
+msgid "Input 2"
+msgstr "Вхід 2"
+
+msgid "Input/Output"
+msgstr "Вхід/Вихід"
+
+msgid "Invert"
+msgstr "Інверсія"
+
+msgid "JCM-2000 Style"
+msgstr "JCM-2000 Style"
+
+msgid "JCM-800 Style"
+msgstr "JCM-800 Style"
+
+msgid "JCM800 Style"
+msgstr "JCM800 Style"
+
+msgid "JTM-45 Style"
+msgstr "JTM-45 Style"
+
+msgid "JTM45 Style"
+msgstr "JTM45 Style"
+
+msgid "Jack Activation"
+msgstr "Активація JACK"
+
+msgid "Jack Buffer Size"
+msgstr "Розмір буфера JACK"
+
+msgid "Jack Buffer Size setting"
+msgstr "Налаштування розміру буфера JACK"
+
+msgid "Jack Init"
+msgstr "Ініціалізація JACK"
+
+msgid "Jack Server _Connection"
+msgstr "_З'єднання з сервером JACK"
+
+msgid "Jack XRun"
+msgstr "Збій JACK (XRun)"
+
+msgid "Jack _Ports"
+msgstr "JACK-_порти"
+
+msgid "Jack init"
+msgstr "Ініціалізація JACK"
+
+msgid "Junior Style"
+msgstr "Junior Style"
+
+msgid "Knee"
+msgstr "Коліно"
+
+msgid "L/H Filter"
+msgstr "Фільтр Н/В"
+
+msgid "L/R.Cr"
+msgstr "Л/П.Кр"
+
+msgid "LADSPA/LV2 Pl_ugins"
+msgstr "LADSPA/LV2 Пл_агіни"
+
+msgid "LFO"
+msgstr "LFO"
+
+msgid "LFO (bpm)"
+msgstr "LFO (уд/хв)"
+
+msgid "LFO Freq"
+msgstr "Частота LFO"
+
+msgid "LFO amplitude"
+msgstr "Амплітуда LFO"
+
+msgid "LFO freq (bpm)"
+msgstr "Частота LFO (уд/хв)"
+
+msgid "LFO in Beats per Minute"
+msgstr "LFO в ударах за хвилину"
+
+msgid "L_V2 only"
+msgstr "Лише L_V2"
+
+msgid "L_iveplay Midi Switch"
+msgstr "L_ive MIDI-перемикач"
+
+msgid "Ladspa Level"
+msgstr "Рівень LADSPA"
+
+msgid "Ladspa _only"
+msgstr "Лише _LADSPA"
+
+msgid "Left Delay in Beats per Minute"
+msgstr "Затримка лівого каналу (уд/хв)"
+
+msgid "Length"
+msgstr "Довжина"
+
+msgid "Level"
+msgstr "Рівень"
+
+msgid "Live"
+msgstr "Живе"
+
+msgid "Live Looper"
+msgstr "Живий лупер"
+
+msgid "Live _Display"
+msgstr "Живий _дисплей"
+
+msgid "Lo"
+msgstr "Низ"
+
+msgid "LoMid"
+msgstr "НизСер"
+
+msgid "Load next unit preset"
+msgstr "Завантажити наступний пресет блоку"
+
+msgid "Load previous unit preset"
+msgstr "Завантажити попередній пресет блоку"
+
+msgid "Logging Window"
+msgstr "Вікно журналу"
+
+msgid "Lopass"
+msgstr "НЧ-фільтр"
+
+msgid "Low"
+msgstr "Низькі"
+
+msgid "Low (Hz)"
+msgstr "Низькі (Гц)"
+
+msgid "Low (hz)"
+msgstr "Низькі (Гц)"
+
+msgid "Low Shelf (Hz)"
+msgstr "Полиця низьких (Гц)"
+
+msgid "Low/High Filter"
+msgstr "Фільтр НЧ/ВЧ"
+
+msgid "Lowcut"
+msgstr "Зріз НЧ"
+
+msgid "Lowpass"
+msgstr "Фільтр НЧ"
+
+msgid "Lowpass filter frequency in the feedback loop"
+msgstr "Частота НЧ-фільтра у петлі фідбеку"
+
+msgid "M-Lead Style"
+msgstr "Стиль M-Lead"
+
+msgid "M2199 Style"
+msgstr "Стиль M2199"
+
+msgid "MB Chorus"
+msgstr "Хорус багатосмуг."
+
+msgid "MB Comp"
+msgstr "Компресор багатосмуг."
+
+msgid "MB Comp St"
+msgstr "Компресор багатосмуг. Ст"
+
+msgid "MB Delay"
+msgstr "Затримка багатосмуг."
+
+msgid "MB Distortion"
+msgstr "Дисторшн багатосмуг."
+
+msgid "MB Echo"
+msgstr "Відлуння багатосмуг."
+
+msgid "MIDI Controller"
+msgstr "MIDI-контролер"
+
+msgid "MIDI Controller Number"
+msgstr "Номер MIDI-контролера"
+
+msgid "MIG 100 H Style"
+msgstr "Стиль MIG 100 H"
+
+msgid "M_idi Controller"
+msgstr "M_IDI-контролер"
+
+msgid "Makeup (db)"
+msgstr "Компенсація (дБ)"
+
+msgid "Marshall Style"
+msgstr "Стиль Marshall"
+
+msgid "Master Gain"
+msgstr "Загальне підсилення"
+
+msgid "Master Slider (idx)"
+msgstr "Головний повзунок (індекс)"
+
+msgid "Max Freq"
+msgstr "Макс. частота"
+
+msgid "Mesa Boogie Style"
+msgstr "Стиль Mesa Boogie"
+
+msgid "Mid"
+msgstr "Середні"
+
+msgid "Midi controller settings"
+msgstr "Налаштування MIDI-контролера"
+
+msgid "Min Freq"
+msgstr "Мін. частота"
+
+msgid "Misc"
+msgstr "Різне"
+
+msgid "Mix"
+msgstr "Мікс"
+
+msgid "Mode"
+msgstr "Режим"
+
+msgid "Model"
+msgstr "Модель"
+
+msgid "Modulation"
+msgstr "Модуляція"
+
+msgid "Mono Amplifier"
+msgstr "Моно підсилювач"
+
+msgid "Mono Level Out"
+msgstr "Рівень виходу моно"
+
+msgid "Moog Filter"
+msgstr "Фільтр Moog"
+
+msgid "Multi Band Chorus"
+msgstr "Багатосмуговий хорус"
+
+msgid "Multi Band Compressor"
+msgstr "Багатосмуговий компресор"
+
+msgid "Multi Band Compressor Stereo"
+msgstr "Багатосмуговий компресор стерео"
+
+msgid "Multi Band Compressor contributed by kokoko3k"
+msgstr "Багатосмуговий компресор від kokoko3k"
+
+msgid "Multi Band Delay"
+msgstr "Багатосмугова затримка"
+
+msgid "Multi Band Distortion"
+msgstr "Багатосмуговий дисторшн"
+
+msgid "Multi Band Echo"
+msgstr "Багатосмугове відлуння"
+
+msgid "MultiBand Delay"
+msgstr "Затримка багатосмуг."
+
+msgid "MultiBand Distortion"
+msgstr "Дисторшн багатосмуг."
+
+msgid "MultiBand Echo"
+msgstr "Відлуння багатосмуг."
+
+msgid "N"
+msgstr "N"
+
+msgid "Name"
+msgstr "Назва"
+
+msgid "New Bank"
+msgstr "Новий банк"
+
+msgid "Next Preset"
+msgstr "Наступний пресет"
+
+msgid "Next Preset Midi Switch"
+msgstr "MIDI-перемикач: наступний пресет"
+
+msgid "No"
+msgstr "Ні"
+
+msgid "Noise Gate"
+msgstr "Шумоподавлювач"
+
+msgid "Note setting for bpm"
+msgstr "Налаштування ноти для уд/хв"
+
+msgid "Notes"
+msgstr "Нотатки"
+
+msgid "Number of Sequences"
+msgstr "Кількість секвенцій"
+
+msgid "Offset"
+msgstr "Зміщення"
+
+msgid "Online"
+msgstr "Онлайн"
+
+msgid "Order"
+msgstr "Порядок"
+
+msgid "Order Rack _Horizontally"
+msgstr "Розташувати стійку _горизонтально"
+
+msgid "Organize"
+msgstr "Впорядкувати"
+
+msgid "Osc. Buffer-size"
+msgstr "Розмір буфера осц."
+
+msgid "Oscilloscope"
+msgstr "Осцилоскоп"
+
+msgid "Output"
+msgstr "Вихід"
+
+msgid "Output _1"
+msgstr "Вихід _1"
+
+msgid "Output _2"
+msgstr "Вихід _2"
+
+msgid "Output scale factor"
+msgstr "Коефіцієнт масштабу виходу"
+
+msgid "Overall Rack output"
+msgstr "Загальний вихід стійки"
+
+msgid "Overall Rack output Volume"
+msgstr "Загальна гучність виходу стійки"
+
+msgid "Overall gain of the de.delay line in percent"
+msgstr "Загальне підсилення лінії затримки у відсотках"
+
+msgid "Overdrive"
+msgstr "Овердрайв"
+
+msgid "P_lugins"
+msgstr "П_лагіни"
+
+msgid "Pan"
+msgstr "Панорама"
+
+msgid "Panoram"
+msgstr "Панорама"
+
+msgid "Panoram Enhancer"
+msgstr "Розширювач панорами"
+
+msgid "Parameter ID: "
+msgstr "ID параметра: "
+
+msgid "Parameter Range"
+msgstr "Діапазон параметра"
+
+msgid "Parameter range outside bounds, changed: "
+msgstr "Параметр поза межами діапазону, змінено: "
+
+msgid "Peak"
+msgstr "Пік"
+
+msgid "Peak EQ"
+msgstr "Піковий EQ"
+
+msgid ""
+"Peak level in dB of second-order Regalia-Mitra peaking equalizer section 1"
+msgstr ""
+"Піковий рівень у дБ секції 1 пікового еквалайзера другого порядку Regalia-"
+"Mitra"
+
+msgid ""
+"Peak level in dB of second-order Regalia-Mitra peaking equalizer section 2"
+msgstr ""
+"Піковий рівень у дБ секції 2 пікового еквалайзера другого порядку Regalia-"
+"Mitra"
+
+msgid "Peavey Style"
+msgstr "Стиль Peavey"
+
+msgid "Percent"
+msgstr "Відсоток"
+
+msgid "Percentage of the de.delay gain level"
+msgstr "Рівень підсилення лінії затримки у відсотках"
+
+msgid "Percentage of the feedback level in the de.delay loop"
+msgstr "Рівень фідбеку у петлі затримки у відсотках"
+
+msgid "Phaser"
+msgstr "Фейзер"
+
+msgid "Phaser Mono"
+msgstr "Фейзер моно"
+
+msgid "Plate Reverb"
+msgstr "Пластинковий реверб"
+
+msgid "Plugin '%1%' already exists: skipped"
+msgstr "Плагін '%1%' вже існує: пропущено"
+
+msgid "Plugin '%1%' has wrong version %2$#4x (current version: %3$#4x)"
+msgstr "Плагін '%1%' має неправильну версію %2$#4x (поточна версія: %3$#4x)"
+
+msgid "Plugin Author"
+msgstr "Автор плагіна"
+
+msgid "Plugin Category"
+msgstr "Категорія плагіна"
+
+msgid "Plugin ID / URI"
+msgstr "ID / URI плагіна"
+
+msgid "Plugin Loader"
+msgstr "Завантажувач плагінів"
+
+msgid "Pool"
+msgstr "Пул"
+
+msgid "Post amplification and threshold"
+msgstr "Постпідсилення і поріг"
+
+msgid "Postamp"
+msgstr "Постпідсилювач"
+
+msgid "Postamp Tube1"
+msgstr "Постпідсилювач Лампа1"
+
+msgid "Postamp Tube2"
+msgstr "Постпідсилювач Лампа2"
+
+msgid "PowerAmp"
+msgstr "Підсилювач потужності"
+
+msgid "Pre Delay"
+msgstr "Пре-затримка"
+
+msgid "Pre Gain"
+msgstr "Пре-підсилення"
+
+msgid "Predelay"
+msgstr "Пре-затримка"
+
+msgid "Preset"
+msgstr "Пресет"
+
+msgid "Preset:"
+msgstr "Пресет:"
+
+msgid "Presets"
+msgstr "Пресети"
+
+msgid "Previous Preset"
+msgstr "Попередній пресет"
+
+msgid "Previous Preset Midi Switch"
+msgstr "MIDI-перемикач: попередній пресет"
+
+msgid "Princeton Style"
+msgstr "Стиль Princeton"
+
+msgid "Q"
+msgstr "Q"
+
+msgid "Quirks: "
+msgstr "Особливості: "
+
+msgid "RM Peaking Equalizer 1"
+msgstr "RM Піковий еквалайзер 1"
+
+msgid "RM Peaking Equalizer 2"
+msgstr "RM Піковий еквалайзер 2"
+
+msgid "R_ack Configuration"
+msgstr "Конфігурація _стійки"
+
+msgid "Rack"
+msgstr "Стійка"
+
+msgid "Randomize Sequence"
+msgstr "Перемішати секвенцію"
+
+msgid "Range"
+msgstr "Діапазон"
+
+msgid "Ratio"
+msgstr "Співвідношення"
+
+msgid "Record files to ~/gxrecord/"
+msgstr "Записувати файли у ~/gxrecord/"
+
+msgid "Record gain control"
+msgstr "Керування підсиленням запису"
+
+msgid "Recorder"
+msgstr "Рекордер"
+
+msgid "Rectifier Style"
+msgstr "Стиль Rectifier"
+
+msgid "Release"
+msgstr "Згасання"
+
+msgid "Release L"
+msgstr "Згасання Л"
+
+msgid "Release R"
+msgstr "Згасання П"
+
+msgid "Reset"
+msgstr "Скинути"
+
+msgid "Reset _All Parameters"
+msgstr "Скинути _всі параметри"
+
+msgid "Rev.Rocket Style"
+msgstr "Стиль Rev.Rocket"
+
+msgid "Reverb"
+msgstr "Реверб"
+
+msgid "ReverseDelay"
+msgstr "ReverseDelay"
+
+msgid "Right Delay in Beats per Minute"
+msgstr "Права затримка в уд/хв"
+
+msgid "Ring Modulator"
+msgstr "Кільцевий модулятор"
+
+msgid "Ring Modulator Mono"
+msgstr "Кільцевий модулятор Моно"
+
+msgid "Ring Modulator Stereo Version"
+msgstr "Кільцевий модулятор Стерео"
+
+msgid "Roland Style"
+msgstr "Roland Style"
+
+msgid "Room Size"
+msgstr "Розмір приміщення"
+
+msgid "RoomSize"
+msgstr "РозмірПрим."
+
+msgid "SOL 100 Style"
+msgstr "SOL 100 Style"
+
+msgid "SR"
+msgstr "SR"
+
+msgid "Sample rates above 96kHz ain't be supported"
+msgstr "Частоти дискретизації понад 96 кГц не підтримуються"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "Save current plugin setting as:"
+msgstr "Зберегти поточні налаштування плагіна як:"
+
+msgid "Scaleable EQ"
+msgstr "Масштабований EQ"
+
+msgid "Scratchpad"
+msgstr "Нотатник"
+
+msgid "Select LADSPA/LV2 plugins for Guitarix"
+msgstr "Вибір LADSPA/LV2 плагінів для Guitarix"
+
+msgid "Select _All"
+msgstr "Вибрати _все"
+
+msgid "Select _None"
+msgstr "Зняти _все"
+
+msgid "Select the program to start jackd if its not running"
+msgstr "Оберіть програму для запуску jackd, якщо він не запущений"
+
+msgid "Send Midi Feedback"
+msgstr "Надсилати MIDI фідбек"
+
+msgid "Set Midi Channel"
+msgstr "Встановити MIDI-канал"
+
+msgid "Set stepper back on Beat "
+msgstr "Повернути кроковик на такт назад "
+
+msgid "Set stepper one Beat back"
+msgstr "Крок назад на один такт"
+
+msgid "Set stepper one Beat forward"
+msgstr "Крок вперед на один такт"
+
+msgid "Set stepper one Start"
+msgstr "Повернути кроковик на початок"
+
+msgid "Setting Jack Buffer Size"
+msgstr "Розмір буфера Jack"
+
+msgid "Shaper"
+msgstr "Формувач"
+
+msgid "Sharp"
+msgstr "Дієз"
+
+msgid "Short Name"
+msgstr "Коротка назва"
+
+msgid "Show"
+msgstr "Показати"
+
+msgid "Show Plugin _Bar"
+msgstr "Показати панель _плагінів"
+
+msgid "Show _Details"
+msgstr "Показати _деталі"
+
+msgid "Show _Logging Box"
+msgstr "Показати журнал _подій"
+
+msgid "Show _Rack"
+msgstr "Показати _рек"
+
+msgid "Show _Tooltips"
+msgstr "Показати _підказки"
+
+msgid "Show _Values"
+msgstr "Показати _значення"
+
+msgid "Show:"
+msgstr "Показати:"
+
+msgid "Simple Drum Step Sequencer"
+msgstr "Простий покроковий барабанний секвенсор"
+
+msgid "Simple mono amplifier simulation"
+msgstr "Проста симуляція моно-підсилювача"
+
+msgid "Skin '%1' not found"
+msgstr "Скін «%1» не знайдено"
+
+msgid "Speed"
+msgstr "Швидкість"
+
+msgid "Speed (bpm)"
+msgstr "Швидкість (уд/хв)"
+
+msgid "Speed in Beats per Minute"
+msgstr "Швидкість в ударах за хвилину"
+
+msgid "Split"
+msgstr "Розділення"
+
+msgid "Split Hi"
+msgstr "Розд. високі"
+
+msgid "Split Lo"
+msgstr "Розд. низькі"
+
+msgid "Split Mid"
+msgstr "Розд. середні"
+
+msgid "St-Recorder"
+msgstr "Ст-рекордер"
+
+msgid "Start Jack"
+msgstr "Запустити Jack"
+
+msgid "Stereo"
+msgstr "Стерео"
+
+msgid "Stereo Delay"
+msgstr "Стерео затримка"
+
+msgid "Stereo Echo"
+msgstr "Стерео відлуння"
+
+msgid "Stereo Recorder"
+msgstr "Стерео рекордер"
+
+msgid "Stereo Verb"
+msgstr "Стерео реверб"
+
+msgid "Sub"
+msgstr "Суб"
+
+msgid "Sum of Band1"
+msgstr "Сума смуги 1"
+
+msgid "Sum of Band2"
+msgstr "Сума смуги 2"
+
+msgid "Sum of Band3"
+msgstr "Сума смуги 3"
+
+msgid "Sum of Band4"
+msgstr "Сума смуги 4"
+
+msgid "Sum of Band5"
+msgstr "Сума смуги 5"
+
+msgid "System"
+msgstr "Система"
+
+msgid "T60 = time (in seconds) to decay 60dB in low-frequency band"
+msgstr "T60 = час (у секундах) спаду на 60 дБ у смузі низьких частот"
+
+msgid "T60 = time (in seconds) to decay 60dB in middle band"
+msgstr "T60 = час (у секундах) спаду на 60 дБ у середній смузі"
+
+msgid "Tape 1"
+msgstr "Стрічка 1"
+
+msgid "Tape 2"
+msgstr "Стрічка 2"
+
+msgid "Tape 3"
+msgstr "Стрічка 3"
+
+msgid "Tape 4"
+msgstr "Стрічка 4"
+
+msgid "The jack buffer size is %1%/frames ... "
+msgstr "Розмір буфера Jack: %1%/кадрів ... "
+
+msgid ""
+"The jack buffer size is %1%/frames is not power of two, Convolver won't run"
+msgstr ""
+"Розмір буфера Jack %1%/кадрів не є степенем двійки, Convolver не запуститься"
+
+msgid "The jack sample rate is %1%/sec"
+msgstr "Частота дискретизації Jack: %1%/сек"
+
+msgid "This is a state file, not a preset file"
+msgstr "Це файл стану, а не файл пресету"
+
+msgid "Thread create failed (signal): %1%"
+msgstr "Не вдалося створити потік (сигнал): %1%"
+
+msgid "Threshold"
+msgstr "Поріг"
+
+msgid "Threshold correction, an anticlip measure"
+msgstr "Корекція порогу — захист від кліпінгу"
+
+msgid "Time (ms)"
+msgstr "Час (мс)"
+
+msgid "Time L"
+msgstr "Час Л"
+
+msgid "Time R"
+msgstr "Час П"
+
+msgid "Time before the compressor releases the sound"
+msgstr "Час до того, як компресор відпустить звук"
+
+msgid "Time before the compressor starts to kick in"
+msgstr "Час до того, як компресор починає спрацьовувати"
+
+msgid "Tone"
+msgstr "Тон"
+
+msgid "Tone Control"
+msgstr "Регулювання тону"
+
+msgid "Tonestack"
+msgstr "Темброблок"
+
+msgid "Treble"
+msgstr "Високі"
+
+msgid "Treble Boost"
+msgstr "Підйом високих"
+
+msgid "Tremolo"
+msgstr "Тремоло"
+
+msgid "Trigger"
+msgstr "Тригер"
+
+msgid "Trio Preamp Style"
+msgstr "Trio Preamp Style"
+
+msgid "Triple Giant Style"
+msgstr "Triple Giant Style"
+
+msgid "Tu_ner midi out"
+msgstr "Тю_нер MIDI вихід"
+
+msgid "Tube 1"
+msgstr "Лампа 1"
+
+msgid "Tube I"
+msgstr "Лампа I"
+
+msgid "Tube II"
+msgstr "Лампа II"
+
+msgid "Tube Screamer"
+msgstr "Tube Screamer"
+
+msgid "Tube Style"
+msgstr "Tube Style"
+
+msgid "Tube1"
+msgstr "Лампа1"
+
+msgid "Tube2"
+msgstr "Лампа2"
+
+msgid "Tuner"
+msgstr "Тюнер"
+
+msgid "Tuner stic_k"
+msgstr "Тюнер-_кнопка"
+
+msgid "Twin Reverb Style"
+msgstr "Twin Reverb Style"
+
+msgid "Twin Style"
+msgstr "Twin Style"
+
+msgid "Type"
+msgstr "Тип"
+
+msgid "Uri launch error: %s"
+msgstr "Помилка запуску URI: %s"
+
+msgid "User Interface"
+msgstr "Інтерфейс"
+
+msgid "Vibe"
+msgstr "Vibe"
+
+msgid "Vibe Mono"
+msgstr "Vibe Mono"
+
+msgid "Vibrato"
+msgstr "Вібрато"
+
+msgid "Vitalize"
+msgstr "Vitalize"
+
+msgid "Volume"
+msgstr "Гучність"
+
+msgid "Volume level in decibels"
+msgstr "Рівень гучності в децибелах"
+
+msgid "Wah"
+msgstr "Вава"
+
+msgid "Warning --> provided more than 2 output ports, ignoring extra ports"
+msgstr "Увага → надано більше 2 вихідних портів, зайві ігноруються"
+
+msgid "Wet"
+msgstr "Обр."
+
+msgid "Wet amount"
+msgstr "Рівень обробленого"
+
+msgid "Wet/Dry"
+msgstr "Обр./Сух."
+
+msgid "Wet/FB"
+msgstr "Обр./ФБ"
+
+msgid "Width"
+msgstr "Ширина"
+
+msgid "Window (%)"
+msgstr "Вікно (%)"
+
+msgid "XOver"
+msgstr "XOver"
+
+msgid "Yes"
+msgstr "Так"
+
+msgid "Zita Rev1"
+msgstr "Zita Rev1"
+
+msgid "_About"
+msgstr "_Про програму"
+
+msgid "_Audio"
+msgstr "_Аудіо"
+
+msgid "_Bank: "
+msgstr "_Банк: "
+
+msgid "_Changed"
+msgstr "_Змінено"
+
+msgid "_Delete Selected"
+msgstr "_Видалити вибране"
+
+msgid "_Engine"
+msgstr "_Рушій"
+
+msgid "_Help"
+msgstr "_Довідка"
+
+msgid "_Input"
+msgstr "_Вхід"
+
+msgid "_Input (Control)"
+msgstr "_Вхід (керування)"
+
+msgid "_Jack Startup Control"
+msgstr "_Керування запуском Jack"
+
+msgid "_Latency"
+msgstr "_Затримка"
+
+msgid "_Meterbridge"
+msgstr "_Мітербридж"
+
+msgid "_Midi"
+msgstr "_MIDI"
+
+msgid "_Mono Plugins"
+msgstr "_Моно плагіни"
+
+msgid "_OK"
+msgstr "_ОК"
+
+msgid "_Options"
+msgstr "_Параметри"
+
+msgid "_Organize"
+msgstr "_Впорядкувати"
+
+msgid "_Output"
+msgstr "_Вихід"
+
+msgid "_Preset Selection"
+msgstr "_Вибір пресету"
+
+msgid "_Presets"
+msgstr "_Пресети"
+
+msgid "_Quit"
+msgstr "_Вийти"
+
+msgid "_Restore Defaults"
+msgstr "_Скинути до типових"
+
+msgid "_Save changes"
+msgstr "_Зберегти зміни"
+
+msgid "_Selected"
+msgstr "_Вибрані"
+
+msgid "_Skin..."
+msgstr "_Скін..."
+
+msgid "_Stereo Plugins"
+msgstr "_Стерео плагіни"
+
+msgid "_Tube"
+msgstr "_Лампа"
+
+msgid "_Tuner show"
+msgstr "_Показати тюнер"
+
+msgid "_Use Animations"
+msgstr "_Анімації"
+
+msgid "abGate"
+msgstr "abGate"
+
+msgid "activate"
+msgstr "активувати"
+
+msgid "add harmonics"
+msgstr "додати гармоніки"
+
+msgid "amount"
+msgstr "величина"
+
+msgid "assign parameter"
+msgstr "призначити параметр"
+
+msgid "attack"
+msgstr "атака"
+
+msgid "auto"
+msgstr "авто"
+
+msgid "auto freq"
+msgstr "авто частота"
+
+msgid "autostart"
+msgstr "автозапуск"
+
+msgid "bal"
+msgstr "бал."
+
+msgid "balance"
+msgstr "баланс"
+
+msgid "bandwidth"
+msgstr "смуга частот"
+
+msgid "bandwidth (Hz)"
+msgstr "смуга частот (Гц)"
+
+msgid "bandwidth (hz)"
+msgstr "смуга частот (гц)"
+
+msgid ""
+"bank '%1' not found (if it was a factory preset please check if it's moved "
+"to the online repository)"
+msgstr ""
+"банк '%1' не знайдено (якщо це був заводський пресет, перевірте, чи його "
+"перенесено до онлайн-репозиторію)"
+
+msgid "banks not found: '%1%'"
+msgstr "банки не знайдено: '%1%'"
+
+msgid "bass"
+msgstr "низькі"
+
+msgid ""
+"bypass jack insert ports: click to toggle\n"
+"  green:   used\n"
+"  yellow:   bypassed\n"
+"click with middle mouse button to connect\n"
+"to midi controller"
+msgstr ""
+"байпас jack-портів вставки: клік для перемикання\n"
+"  зелений:   використовується\n"
+"  жовтий:   байпас\n"
+"клік середньою кнопкою миші для підключення\n"
+"до MIDI-контролера"
+
+msgid "bypass the rack for direct output"
+msgstr "байпас рейку для прямого виходу"
+
+msgid "can't bank"
+msgstr "не вдається відкрити банк"
+
+msgid "can't copy to config dir"
+msgstr "не вдається скопіювати до теки конфігурації"
+
+msgid "can't copy to new config dir"
+msgstr "не вдається скопіювати до нової теки конфігурації"
+
+msgid "can't copy to new config preset dir"
+msgstr "не вдається скопіювати до нової теки пресетів конфігурації"
+
+msgid "can't create '%1%' in directory '%2%'"
+msgstr "не вдається створити '%1%' у теці '%2%'"
+
+msgid "can't create file in '%1%' !!??"
+msgstr "не вдається створити файл у '%1%' !!??"
+
+msgid "can't create guitarix config dir '%1%'"
+msgstr "не вдається створити теку конфігурації guitarix '%1%'"
+
+msgid "can't create thread"
+msgstr "не вдається створити потік"
+
+msgid "can't disconnect jack"
+msgstr "не вдається відключити jack"
+
+msgid "can't download preset from https://musical-artifacts.com/"
+msgstr "не вдається завантажити пресет з https://musical-artifacts.com/"
+
+msgid "can't get client uuid"
+msgstr "не вдається отримати UUID клієнта"
+
+msgid "can't get memory for ringbuffer"
+msgstr "не вдається виділити пам'ять для кільцевого буфера"
+
+msgid "can't get requested jack instance name '%1%'"
+msgstr "не вдається отримати запитувану назву екземпляра jack '%1%'"
+
+msgid "can't move; file has been copied"
+msgstr "не вдається перемістити; файл скопійовано"
+
+msgid "can't remove copied file!?"
+msgstr "не вдається видалити скопійований файл!?"
+
+msgid "click to delete the bank"
+msgstr "клік для видалення банку"
+
+msgid "click to edit the bank name"
+msgstr "клік для редагування назви банку"
+
+msgid "click to set to readonly"
+msgstr "клік для встановлення лише для читання"
+
+msgid "coarse"
+msgstr "грубо"
+
+msgid "coloration"
+msgstr "забарвлення"
+
+msgid "column"
+msgstr "стовпець"
+
+msgid "compensate latency"
+msgstr "компенсація затримки"
+
+msgid "container for preset window when rack is not shown"
+msgstr "контейнер вікна пресетів коли рейк прихований"
+
+msgid "convert presetfile"
+msgstr "конвертувати файл пресетів"
+
+msgid "convolver"
+msgstr "згортач"
+
+msgid "couldn't create %1%"
+msgstr "не вдалося створити %1%"
+
+msgid "couldn't move to %1%"
+msgstr "не вдалося перемістити до %1%"
+
+msgid "couldn't open %1%"
+msgstr "не вдалося відкрити %1%"
+
+msgid "couldn't remove %1%"
+msgstr "не вдалося видалити %1%"
+
+msgid "couldn't rename %1% to %2%"
+msgstr "не вдалося перейменувати %1% на %2%"
+
+msgid "couldn't write %1%"
+msgstr "не вдалося записати %1%"
+
+msgid "create preset bank"
+msgstr "створити банк пресетів"
+
+msgid "ctrl-c"
+msgstr "ctrl-c"
+
+msgid "damaged bank file; click to delete"
+msgstr "пошкоджений файл банку; клік для видалення"
+
+msgid "damp"
+msgstr "демпфування"
+
+msgid "damping (dB) when the gate is closed"
+msgstr "демпфування (дБ) коли шлюз закрито"
+
+msgid "dec diff 1"
+msgstr "спад дифузії 1"
+
+msgid "dec diff 2"
+msgstr "спад дифузії 2"
+
+msgid "default"
+msgstr "за замовчуванням"
+
+msgid "delay left or right channel by the specified amount (unit: ms)"
+msgstr "затримка лівого або правого каналу на задану величину (одиниця: мс)"
+
+msgid "delete preset"
+msgstr "видалити пресет"
+
+msgid "depth"
+msgstr "глибина"
+
+msgid "detune and pitch shift up"
+msgstr "розстроювання та підвищення тону"
+
+msgid "diff delay"
+msgstr "затримка дифузії"
+
+msgid "directory from which .glade files are loaded"
+msgstr "тека з якої завантажуються .glade файли"
+
+msgid "directory with guitarix plugins (.so files)"
+msgstr "тека з плагінами guitarix (.so файли)"
+
+msgid "directory with skin style definitions (.css files)"
+msgstr "тека з визначеннями стилів оформлення (.css файли)"
+
+msgid "disable auto save to state file when quit"
+msgstr "вимкнути автозбереження до файлу стану при виході"
+
+msgid "display the name as caption above the control"
+msgstr "відображати назву як підпис над елементом керування"
+
+msgid "don't ask on startup"
+msgstr "не питати при запуску"
+
+msgid "drive"
+msgstr "драйв"
+
+msgid "dry/feedback  "
+msgstr "сух./фідбек  "
+
+msgid "dry/wet"
+msgstr "сухий/оброблений"
+
+msgid "dump parameter table in json format"
+msgstr "дамп таблиці параметрів у форматі json"
+
+msgid "effect"
+msgstr "ефект"
+
+msgid "enable auto save (only in server mode)"
+msgstr "увімкнути автозбереження (лише в режимі сервера)"
+
+msgid ""
+"enter the program you want to start in the box below\n"
+"(if the box remains empty no jack server will be started)"
+msgstr ""
+"введіть програму, яку хочете запустити, у поле нижче\n"
+"(якщо поле залишиться порожнім — jack-сервер не буде запущено)"
+
+msgid "erase"
+msgstr "стерти"
+
+msgid "error loading %1% from file %2%"
+msgstr "помилка завантаження %1% з файлу %2%"
+
+msgid "error loading state from file %1%"
+msgstr "помилка завантаження стану з файлу %1%"
+
+msgid "expand effect unit"
+msgstr "розгорнути блок ефекту"
+
+msgid "expander unit"
+msgstr "блок розширювача"
+
+msgid "factory preset list not found"
+msgstr "список заводських пресетів не знайдено"
+
+msgid "failed to load online help   "
+msgstr "не вдалося завантажити онлайн-довідку   "
+
+msgid "feedback"
+msgstr "фідбек"
+
+msgid "fine"
+msgstr "точно"
+
+msgid "follow playhead"
+msgstr "стежити за позицією відтворення"
+
+msgid ""
+"for impulse response it use zita-convolver\n"
+"by Fons Adriaensen\n"
+"(http://www.kokkinizita.net/linuxaudio/index.html)\n"
+"\n"
+"The included IR-files are contributed by\n"
+"David Fau Casquel (BESTPLUGINS)\n"
+"home: http://www.youtube.com/bestplugins\n"
+"\n"
+"authors: Hermann Meyer &lt;brummer-@web.de&gt;\n"
+"authors: James Warden &lt;warjamy@yahoo.com&gt;\n"
+"authors: Andreas Degert &lt;andreas.degert@googlemail.com&gt;\n"
+"authors: Pete Shorthose &lt;pshorthose@gmail.com&gt;\n"
+"authors: Markus Schmidt &lt;schmidt@boomshop.net&gt;\n"
+"\n"
+"website: http://guitarix.org/\n"
+msgstr ""
+"для імпульсного відгуку використовується zita-convolver\n"
+"автор Fons Adriaensen\n"
+"(http://www.kokkinizita.net/linuxaudio/index.html)\n"
+"\n"
+"Включені IR-файли надані\n"
+"David Fau Casquel (BESTPLUGINS)\n"
+"home: http://www.youtube.com/bestplugins\n"
+"\n"
+"authors: Hermann Meyer &lt;brummer-@web.de&gt;\n"
+"authors: James Warden &lt;warjamy@yahoo.com&gt;\n"
+"authors: Andreas Degert &lt;andreas.degert@googlemail.com&gt;\n"
+"authors: Pete Shorthose &lt;pshorthose@gmail.com&gt;\n"
+"authors: Markus Schmidt &lt;schmidt@boomshop.net&gt;\n"
+"\n"
+"website: http://guitarix.org/\n"
+
+msgid "freeze"
+msgstr "заморозити"
+
+msgid "freq"
+msgstr "част."
+
+msgid "frequency"
+msgstr "частота"
+
+msgid "frequency (Hz)"
+msgstr "частота (Гц)"
+
+msgid "frequency (hz)"
+msgstr "частота (гц)"
+
+msgid "frequency split Hz"
+msgstr "розподіл частот Гц"
+
+msgid "from file %1%"
+msgstr "з файлу %1%"
+
+msgid "gain"
+msgstr "підсилення"
+
+msgid "gain (dB)"
+msgstr "підсилення (дБ)"
+
+msgid "gain (dB) above 16 kHz"
+msgstr "підсилення (дБ) вище 16 кГц"
+
+msgid "gain (dB) at 1 kHz"
+msgstr "підсилення (дБ) на 1 кГц"
+
+msgid "gain (dB) at 125 Hz"
+msgstr "підсилення (дБ) на 125 Гц"
+
+msgid "gain (dB) at 16 kHz"
+msgstr "підсилення (дБ) на 16 кГц"
+
+msgid "gain (dB) at 2 kHz"
+msgstr "підсилення (дБ) на 2 кГц"
+
+msgid "gain (dB) at 250 Hz"
+msgstr "підсилення (дБ) на 250 Гц"
+
+msgid "gain (dB) at 31.25 Hz"
+msgstr "підсилення (дБ) на 31.25 Гц"
+
+msgid "gain (dB) at 4 kHz"
+msgstr "підсилення (дБ) на 4 кГц"
+
+msgid "gain (dB) at 500 Hz"
+msgstr "підсилення (дБ) на 500 Гц"
+
+msgid "gain (dB) at 62.5 Hz"
+msgstr "підсилення (дБ) на 62.5 Гц"
+
+msgid "gain (dB) at 8 kHz"
+msgstr "підсилення (дБ) на 8 кГц"
+
+msgid "gain (dB) below 31.25 Hz"
+msgstr "підсилення (дБ) нижче 31.25 Гц"
+
+msgid "gain trim for processed signal (unit: dB)"
+msgstr "підрізання підсилення обробленого сигналу (одиниця: дБ)"
+
+msgid "gain(db)"
+msgstr "підсил.(дб)"
+
+msgid "gtk builder"
+msgstr "gtk builder"
+
+msgid "guitarix"
+msgstr "guitarix"
+
+msgid "guitarix port connections"
+msgstr "з'єднання портів guitarix"
+
+msgid "guitarix: MIDI Controller"
+msgstr "guitarix: MIDI-контролер"
+
+msgid "guitarix: Set MIDI Controller"
+msgstr "guitarix: налаштувати MIDI-контролер"
+
+msgid "high-cut "
+msgstr "зріз ВЧ "
+
+msgid "high-freq cutoff Hz"
+msgstr "зріз верхніх частот Гц"
+
+msgid "high-pass "
+msgstr "ФВЧ "
+
+msgid "highpass (hz)"
+msgstr "ФВЧ (гц)"
+
+msgid "highpass(hz)"
+msgstr "ФВЧ(гц)"
+
+msgid "import file"
+msgstr "імпортувати файл"
+
+msgid "include MIDI controllers in _presets"
+msgstr "включити MIDI-контролери до _пресетів"
+
+msgid "invalid format, Parameter skipped: "
+msgstr "невірний формат, параметр пропущено: "
+
+msgid "invalid style '%1%' on command line"
+msgstr "недійсний стиль '%1%' у командному рядку"
+
+msgid ""
+"jack connection status: click to toggle\n"
+"  green:   connected\n"
+"  red:       disconnected"
+msgstr ""
+"статус з'єднання jack: клік для перемикання\n"
+"  зелений:   підключено\n"
+"  червоний:  відключено"
+
+msgid "jack has bumped us out!!   "
+msgstr "jack відключив нас!!   "
+
+msgid "knee"
+msgstr "коліно"
+
+msgid "label"
+msgstr "мітка"
+
+msgid "latency is %1%"
+msgstr "затримка: %1%"
+
+msgid "latency settings"
+msgstr "налаштування затримки"
+
+msgid "left"
+msgstr "ліво"
+
+msgid "left %"
+msgstr "ліво %"
+
+msgid "left delay (bpm)"
+msgstr "затримка ліво (уд/хв)"
+
+msgid "left gain"
+msgstr "підсилення ліво"
+
+msgid "left time (bpm)"
+msgstr "час ліво (уд/хв)"
+
+msgid "left/right channel crossing"
+msgstr "перехрестя лівого/правого каналу"
+
+msgid "left/right trim for processed signal"
+msgstr "підрізання ліво/право обробленого сигналу"
+
+msgid "level"
+msgstr "рівень"
+
+msgid "linear"
+msgstr "лінійний"
+
+msgid "load file %1 "
+msgstr "завантажити файл %1 "
+
+msgid "load preset"
+msgstr "завантажити пресет"
+
+msgid "load state"
+msgstr "завантажити стан"
+
+msgid "load state file on startup"
+msgstr "завантажувати файл стану при запуску"
+
+msgid "loaded preset"
+msgstr "пресет завантажено"
+
+msgid "loaded state"
+msgstr "стан завантажено"
+
+msgid "loading converted state"
+msgstr "завантаження конвертованого стану"
+
+msgid "log."
+msgstr "лог."
+
+msgid "lookup plugin"
+msgstr "знайти плагін"
+
+msgid "low"
+msgstr "низькі"
+
+msgid "low fi.highpass"
+msgstr "low fi.ФВЧ"
+
+msgid "low highcutoff"
+msgstr "низький зріз ВЧ"
+
+msgid "low-cut "
+msgstr "зріз НЧ "
+
+msgid "low-freq cutoff Hz"
+msgstr "зріз нижніх частот Гц"
+
+msgid "low_highcutoff"
+msgstr "низький_зрізВЧ"
+
+msgid "low_highpass"
+msgstr "низький_ФВЧ"
+
+msgid "lower"
+msgstr "нижній"
+
+msgid "lowpass (hz)"
+msgstr "ФНЧ (гц)"
+
+msgid "lowpass(hz)"
+msgstr "ФНЧ(гц)"
+
+msgid "main"
+msgstr "головний"
+
+msgid "major version mismatch in %1%: found %2%, expected %3%"
+msgstr "невідповідність основної версії у %1%: знайдено %2%, очікується %3%"
+
+msgid "manage effect unit presets"
+msgstr "керування пресетами блоку ефектів"
+
+msgid "manual"
+msgstr "вручну"
+
+msgid "marked rows: range depends on samplerate; using 44100 as fixed value"
+msgstr ""
+"позначені рядки: діапазон залежить від частоти дискретизації; "
+"використовується 44100 як фіксоване значення"
+
+msgid "max Hz"
+msgstr "макс. Гц"
+
+msgid "menubar"
+msgstr "панель меню"
+
+msgid "middle"
+msgstr "середні"
+
+msgid "middle low"
+msgstr "нижні середні"
+
+msgid "middle treble"
+msgstr "верхні середні"
+
+msgid "midi standard controllers: number expected"
+msgstr "стандартні MIDI-контролери: очікується число"
+
+msgid "min Hz"
+msgstr "мін. Гц"
+
+msgid "mix down to mono file %1 "
+msgstr "звести в моно-файл %1 "
+
+msgid "mode"
+msgstr "режим"
+
+msgid "mono"
+msgstr "моно"
+
+msgid "mono rack"
+msgstr "моно-рек"
+
+msgid "mono/stereo"
+msgstr "моно/стерео"
+
+msgid "no HOME environment variable"
+msgstr "не задана змінна середовища HOME"
+
+msgid "no cleanup"
+msgstr "без очищення"
+
+msgid "no file selected"
+msgstr "файл не вибрано"
+
+msgid "no impulseresponse file"
+msgstr "файл імпульсного відгуку відсутній"
+
+msgid "no read/write access in guitarix config dir '%1%'"
+msgstr "немає доступу на читання/запис у теці конфігурації guitarix '%1%'"
+
+msgid "non preset-parameter "
+msgstr "не є параметром пресету "
+
+msgid "non saveable parameter "
+msgstr "параметр не зберігається "
+
+msgid "normal"
+msgstr "звичайний"
+
+msgid "not found"
+msgstr "не знайдено"
+
+msgid "not found or parse error"
+msgstr "не знайдено або помилка розбору"
+
+msgid "nsm startup"
+msgstr "запуск NSM"
+
+msgid "number of skins is 0"
+msgstr "кількість тем дорівнює 0"
+
+msgid ""
+"old config directory found (.gx_head). state file and standard presets file have been copied to the new directory (.config/guitarix).\n"
+" Additional old preset files can be imported into the new bank scheme by mouse drag and drop with a file manager"
+msgstr ""
+"знайдено стару теку конфігурації (.gx_head). Файл стану та стандартні пресети скопійовано до нової теки (.config/guitarix).\n"
+" Додаткові старі файли пресетів можна імпортувати в нову схему банків перетягуванням мишею у файловому менеджері"
+
+msgid "on/off"
+msgstr "увімк./вимк."
+
+msgid "open factory preset"
+msgstr "відкрити фабричний пресет"
+
+msgid "open preset"
+msgstr "відкрити пресет"
+
+msgid "operate a MIDI controller to set the controller number"
+msgstr "натисніть MIDI-контролер для встановлення його номера"
+
+msgid "optional-gui not supported by server"
+msgstr "сервер не підтримує optional-gui"
+
+msgid "other"
+msgstr "інше"
+
+msgid "output mix (signal / effect)"
+msgstr "мікс виходу (сигнал / ефект)"
+
+msgid "overall gain of the input"
+msgstr "загальне підсилення входу"
+
+msgid "overall gain_out of the delay line in percent"
+msgstr "загальне підсилення виходу лінії затримки у відсотках"
+
+msgid "overdub"
+msgstr "overdub"
+
+msgid "panning of output (left / right)"
+msgstr "панорама виходу (ліво / право)"
+
+msgid "parameter %1%: unknown enum value: %2%"
+msgstr "параметр %1%: невідоме значення переліку: %2%"
+
+msgid "parameter %1: value %2 out of range [%3, %4]"
+msgstr "параметр %1: значення %2 поза діапазоном [%3, %4]"
+
+msgid "parameter load"
+msgstr "завантаження параметрів"
+
+msgid "parse error"
+msgstr "помилка розбору"
+
+msgid "parse error in %1%"
+msgstr "помилка розбору у %1%"
+
+msgid "peak"
+msgstr "пік"
+
+msgid "peak gain"
+msgstr "підсилення піку"
+
+msgid "percentage clip at the delay length "
+msgstr "відсоток обрізання довжини затримки "
+
+msgid "percentage cut on the delay start "
+msgstr "відсоток зрізу на початку затримки "
+
+msgid "percentage of processed signal in output signal"
+msgstr "відсоток обробленого сигналу у вихідному сигналі"
+
+msgid "percentage of the delay gain level"
+msgstr "відсоток рівня підсилення затримки"
+
+msgid "play all tapes "
+msgstr "відтворити всі доріжки "
+
+msgid "play reverse"
+msgstr "відтворити у зворотньому напрямку"
+
+msgid "play tape 1"
+msgstr "відтворити доріжку 1"
+
+msgid "play tape 2"
+msgstr "відтворити доріжку 2"
+
+msgid "play tape 3"
+msgstr "відтворити доріжку 3"
+
+msgid "play tape 4"
+msgstr "відтворити доріжку 4"
+
+msgid "playback speed "
+msgstr "швидкість відтворення "
+
+msgid "post"
+msgstr "пост"
+
+msgid "pre"
+msgstr "пре"
+
+msgid "pre 12AT7/ master 6V6"
+msgstr "pre 12AT7/ master 6V6"
+
+msgid "pre 12AT7/ push pull 6V6"
+msgstr "pre 12AT7/ push pull 6V6"
+
+msgid "pre 12AU7/ master 6V6"
+msgstr "pre 12AU7/ master 6V6"
+
+msgid "pre 12AU7/ push-pull 6V6"
+msgstr "pre 12AU7/ push-pull 6V6"
+
+msgid "pre 12ax7/ master 6V6"
+msgstr "pre 12ax7/ master 6V6"
+
+msgid "pre 12ax7/ push-pull 6V6"
+msgstr "pre 12ax7/ push-pull 6V6"
+
+msgid "pre 6DJ8/ master 6V6"
+msgstr "pre 6DJ8/ master 6V6"
+
+msgid "pre 6DJ8/ push-pull 6V6"
+msgstr "pre 6DJ8/ push-pull 6V6"
+
+msgid "predefined factory preset bank"
+msgstr "вбудований фабричний банк пресетів"
+
+msgid "predelay ms"
+msgstr "переддатримка мс"
+
+msgid "preset-parameter "
+msgstr "параметр пресету "
+
+msgid "print log on terminal"
+msgstr "виводити лог у термінал"
+
+msgid "qjackctl"
+msgstr "qjackctl"
+
+msgid "radiobutton"
+msgstr "перемикач"
+
+msgid "ratio"
+msgstr "співвідношення"
+
+msgid "read parameter"
+msgstr "зчитати параметр"
+
+msgid "readonly bank, click to change to read-write"
+msgstr "банк лише для читання, натисніть щоб дозволити запис"
+
+msgid "recall MIDI state"
+msgstr "відновити стан MIDI"
+
+msgid "recall plugin settings"
+msgstr "відновити налаштування плагіна"
+
+msgid "recall settings"
+msgstr "відновити налаштування"
+
+msgid "recall state"
+msgstr "відновити стан"
+
+msgid "record"
+msgstr "запис"
+
+msgid "release"
+msgstr "згасання"
+
+msgid "remove bank"
+msgstr "видалити банк"
+
+msgid "remove plugin preset"
+msgstr "видалити пресет плагіна"
+
+msgid "remove..."
+msgstr "видалити..."
+
+msgid "rename bank"
+msgstr "перейменувати банк"
+
+msgid "reorder presetfile"
+msgstr "змінити порядок файлу пресетів"
+
+msgid "resampling from %1 to %2"
+msgstr "ресемплінг з %1 до %2"
+
+msgid "resonat"
+msgstr "резонанс"
+
+msgid "resonator"
+msgstr "резонатор"
+
+msgid "reverb_on_of"
+msgstr "реверб увімк/вимк"
+
+msgid "right"
+msgstr "право"
+
+msgid "right %"
+msgstr "право %"
+
+msgid "right delay (bpm)"
+msgstr "затримка права (уд/хв)"
+
+msgid "right gain"
+msgstr "підсилення права"
+
+msgid "right time (bpm)"
+msgstr "час права (уд/хв)"
+
+msgid "save banklist"
+msgstr "зберегти список банків"
+
+msgid "save plugin preset"
+msgstr "зберегти пресет плагіна"
+
+msgid "save preset"
+msgstr "зберегти пресет"
+
+msgid "save..."
+msgstr "зберегти..."
+
+msgid ""
+"scratch preset bank: changes will be persistent (without explicit saving)"
+msgstr ""
+"чорновий банк пресетів: зміни зберігаються автоматично (без явного "
+"збереження)"
+
+msgid "select"
+msgstr "вибрати"
+
+msgid "select file format"
+msgstr "вибрати формат файлу"
+
+msgid "select tact"
+msgstr "вибрати такт"
+
+msgid "session save"
+msgstr "збереження сесії"
+
+msgid "sharp"
+msgstr "різкий"
+
+msgid "sharper"
+msgstr "гостріше"
+
+msgid "shrink effect unit"
+msgstr "згорнути блок ефекту"
+
+msgid "signal USR1 received, save settings"
+msgstr "отримано сигнал USR1, збереження налаштувань"
+
+msgid "signal usr1 skipped"
+msgstr "сигнал usr1 пропущено"
+
+msgid "signal usr2 skipped"
+msgstr "сигнал usr2 пропущено"
+
+msgid "signal_handler"
+msgstr "обробник сигналів"
+
+msgid "simple volume control"
+msgstr "простий регулятор гучності"
+
+msgid "softclip"
+msgstr "м'яке обмеження"
+
+msgid "sound modification by feedback"
+msgstr "зміна звуку через фідбек"
+
+msgid "speed"
+msgstr "швидкість"
+
+msgid "speed (bpm)"
+msgstr "швидкість (уд/хв)"
+
+msgid "split high freq"
+msgstr "розділення високих частот"
+
+msgid "split low freq"
+msgstr "розділення низьких частот"
+
+msgid "split m. freq"
+msgstr "розділення сер. частот"
+
+msgid "standard"
+msgstr "стандартний"
+
+msgid "start a new row of controls in the rackbox unit"
+msgstr "почати новий рядок елементів керування в блоці рек"
+
+msgid ""
+"status of event log since last view:\n"
+"  grey:       ok\n"
+"  yellow:     warnings\n"
+"  red:         errors occurred"
+msgstr ""
+"стан журналу подій з останнього перегляду:\n"
+"  сірий:      ок\n"
+"  жовтий:     попередження\n"
+"  червоний:   виникли помилки"
+
+msgid "step"
+msgstr "крок"
+
+msgid "stereo"
+msgstr "стерео"
+
+msgid "stereo rack, horiz. mode"
+msgstr "стерео-рек, горизонт. режим"
+
+msgid "stereo rack, vertical mode"
+msgstr "стерео-рек, вертикальний режим"
+
+msgid "strings to search for (use ▼/▲):"
+msgstr "рядки для пошуку (використовуйте ▼/▲):"
+
+msgid "sum"
+msgstr "сума"
+
+msgid "system startup"
+msgstr "запуск системи"
+
+msgid "threshold"
+msgstr "поріг"
+
+msgid ""
+"threshold (dB) value\n"
+"put it just above the noise level"
+msgstr ""
+"значення порогу (дБ)\n"
+"встановіть трохи вище рівня шуму"
+
+msgid "time (ms) to keep open when input is below threshold"
+msgstr "час (мс) утримання відкритим при сигналі нижче порогу"
+
+msgid "time (ms) until gate opens (sensitivity)"
+msgstr "час (мс) до відкриття гейту (чутливість)"
+
+msgid "toggle parameter"
+msgstr "перемикач параметра"
+
+msgid "treble"
+msgstr "високі"
+
+msgid "trigger "
+msgstr "тригер "
+
+msgid "tube1"
+msgstr "лампа 1"
+
+msgid "tube2"
+msgstr "лампа 2"
+
+msgid "type"
+msgstr "тип"
+
+msgid "unknown error"
+msgstr "невідома помилка"
+
+msgid "unknown jack ports section: "
+msgstr "невідома секція портів JACK: "
+
+msgid "unknown jack server communication error"
+msgstr "невідома помилка зв'язку з сервером JACK"
+
+msgid "unknown parameter: "
+msgstr "невідомий параметр: "
+
+msgid "unknown preset section: "
+msgstr "невідома секція пресетів: "
+
+msgid "unknown section: "
+msgstr "невідома секція: "
+
+msgid "upper"
+msgstr "верхній"
+
+msgid "use \"guitarix -h\" to get a help text"
+msgstr "використайте \"guitarix -h\" для отримання довідки"
+
+msgid "use Level"
+msgstr "використати рівень"
+
+msgid "use dry/wet Box"
+msgstr "використати блок сух./обр."
+
+msgid "use mono Box"
+msgstr "використати моно-блок"
+
+msgid "value"
+msgstr "значення"
+
+msgid "warning message does not exist"
+msgstr "попереджувальне повідомлення відсутнє"
+
+msgid "we are not a jack gxjack.client, server may be down"
+msgstr "не є JACK-клієнтом gxjack.client, сервер може бути вимкнений"
+
+msgid "wet/dry"
+msgstr "обр./сух."
+
+msgid "width"
+msgstr "ширина"
+
+msgid ""
+"wrong format version (is %1, need %2)\n"
+"click to convert"
+msgstr ""
+"невірна версія формату (є %1, потрібна %2)\n"
+"натисніть для конвертації"
